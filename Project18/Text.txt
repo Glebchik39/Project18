@@ -1,0 +1,11 @@
+Letters: A
+Letters: B
+Letters: C
+Letters: D
+numbers: 5
+numbers: 6
+numbers: 7
+numbers: 8
+numbers: 9
+Letters: J
+
